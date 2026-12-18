@@ -8,18 +8,18 @@ Status: **passed with documented caveats**
 |---|---:|---:|---:|
 | `lazy.conf` | 5 | 41 | 0 |
 | `lazy_group.conf` | 5 | 64 | 0 |
-| `sr_ad_only.conf` | 57662 | 0 | 0 |
-| `sr_adb.conf` | 58385 | 5 | 0 |
+| `sr_ad_only.conf` | 58038 | 0 | 0 |
+| `sr_adb.conf` | 58761 | 5 | 0 |
 | `sr_backcn.conf` | 4 | 5 | 0 |
-| `sr_backcn_ad.conf` | 57666 | 5 | 0 |
+| `sr_backcn_ad.conf` | 58042 | 5 | 0 |
 | `sr_cnip.conf` | 393 | 5 | 0 |
-| `sr_cnip_ad.conf` | 58055 | 5 | 0 |
-| `sr_direct_banad.conf` | 57664 | 5 | 0 |
-| `sr_proxy_banad.conf` | 57671 | 5 | 0 |
-| `sr_top500_banlist.conf` | 30271 | 6 | 0 |
-| `sr_top500_banlist_ad.conf` | 87933 | 6 | 0 |
+| `sr_cnip_ad.conf` | 58431 | 5 | 0 |
+| `sr_direct_banad.conf` | 58040 | 5 | 0 |
+| `sr_proxy_banad.conf` | 58047 | 5 | 0 |
+| `sr_top500_banlist.conf` | 30272 | 6 | 0 |
+| `sr_top500_banlist_ad.conf` | 88310 | 6 | 0 |
 | `sr_top500_whitelist.conf` | 780 | 6 | 0 |
-| `sr_top500_whitelist_ad.conf` | 58442 | 6 | 0 |
+| `sr_top500_whitelist_ad.conf` | 58818 | 6 | 0 |
 
 ## `lazy.conf`
 
@@ -163,7 +163,7 @@ Status: **passed with documented caveats**
 - **WARNING / changed**, line 9: skip-proxy entries mapped to direct filter rules; bypassing the tunnel and direct routing are not identical (`192.168.0.0/16, 10.0.0.0/8, 172.16.0.0/12, fe80::/10, fc00::/7, localhost, *.local, *.lan, *.internal, e.crashlytics.com, captive.apple.com, sequoia.apple.com, seed-sequoia.siri.ap`)
 - **WARNING / changed**, line 10: bypass-tun mapped to QuanX excluded_routes; validate equivalent tunnel scope (`bypass-tun = 10.0.0.0/8,100.64.0.0/10,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,192.0.0.0/24,192.0.2.0/24,192.88.99.0/24,192.168.0.0/16,198.18.0.0/15,198.51.100.0/24,203.0.113.0/24,`)
 - **WARNING / changed**, line 11: DNS resolver list mapped to QuanX; resolver order/fallback and mixed encrypted/unencrypted DNS semantics may differ (`https://dns.alidns.com/dns-query, https://doh.pub/dns-query`)
-- **WARNING / changed**, line 58494: Copied MITM hostnames; QuanX certificate installation/trust and TLS behavior must be configured separately (`hostname = *.google.cn,*.googlevideo.com`)
+- **WARNING / changed**, line 58870: Copied MITM hostnames; QuanX certificate installation/trust and TLS behavior must be configured separately (`hostname = *.google.cn,*.googlevideo.com`)
 
 ## `sr_backcn.conf`
 
@@ -181,7 +181,7 @@ Status: **passed with documented caveats**
 - **WARNING / changed**, line 9: skip-proxy entries mapped to direct filter rules; bypassing the tunnel and direct routing are not identical (`192.168.0.0/16, 10.0.0.0/8, 172.16.0.0/12, fe80::/10, fc00::/7, localhost, *.local, *.lan, *.internal, e.crashlytics.com, captive.apple.com, sequoia.apple.com, seed-sequoia.siri.ap`)
 - **WARNING / changed**, line 10: bypass-tun mapped to QuanX excluded_routes; validate equivalent tunnel scope (`bypass-tun = 10.0.0.0/8,100.64.0.0/10,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,192.0.0.0/24,192.0.2.0/24,192.88.99.0/24,192.168.0.0/16,198.18.0.0/15,198.51.100.0/24,203.0.113.0/24,`)
 - **WARNING / changed**, line 11: DNS resolver list mapped to QuanX; resolver order/fallback and mixed encrypted/unencrypted DNS semantics may differ (`https://dns.alidns.com/dns-query, https://doh.pub/dns-query`)
-- **WARNING / changed**, line 57718: Copied MITM hostnames; QuanX certificate installation/trust and TLS behavior must be configured separately (`hostname = *.google.cn,*.googlevideo.com`)
+- **WARNING / changed**, line 58094: Copied MITM hostnames; QuanX certificate installation/trust and TLS behavior must be configured separately (`hostname = *.google.cn,*.googlevideo.com`)
 
 ## `sr_cnip.conf`
 
@@ -199,7 +199,7 @@ Status: **passed with documented caveats**
 - **WARNING / changed**, line 9: skip-proxy entries mapped to direct filter rules; bypassing the tunnel and direct routing are not identical (`192.168.0.0/16, 10.0.0.0/8, 172.16.0.0/12, fe80::/10, fc00::/7, localhost, *.local, *.lan, *.internal, e.crashlytics.com, captive.apple.com, sequoia.apple.com, seed-sequoia.siri.ap`)
 - **WARNING / changed**, line 10: bypass-tun mapped to QuanX excluded_routes; validate equivalent tunnel scope (`bypass-tun = 10.0.0.0/8,100.64.0.0/10,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,192.0.0.0/24,192.0.2.0/24,192.88.99.0/24,192.168.0.0/16,198.18.0.0/15,198.51.100.0/24,203.0.113.0/24,`)
 - **WARNING / changed**, line 11: DNS resolver list mapped to QuanX; resolver order/fallback and mixed encrypted/unencrypted DNS semantics may differ (`https://dns.alidns.com/dns-query, https://doh.pub/dns-query`)
-- **WARNING / changed**, line 58145: Copied MITM hostnames; QuanX certificate installation/trust and TLS behavior must be configured separately (`hostname = *.google.cn,*.googlevideo.com`)
+- **WARNING / changed**, line 58521: Copied MITM hostnames; QuanX certificate installation/trust and TLS behavior must be configured separately (`hostname = *.google.cn,*.googlevideo.com`)
 
 ## `sr_direct_banad.conf`
 
@@ -208,7 +208,7 @@ Status: **passed with documented caveats**
 - **WARNING / changed**, line 9: skip-proxy entries mapped to direct filter rules; bypassing the tunnel and direct routing are not identical (`192.168.0.0/16, 10.0.0.0/8, 172.16.0.0/12, fe80::/10, fc00::/7, localhost, *.local, *.lan, *.internal, e.crashlytics.com, captive.apple.com, sequoia.apple.com, seed-sequoia.siri.ap`)
 - **WARNING / changed**, line 10: bypass-tun mapped to QuanX excluded_routes; validate equivalent tunnel scope (`bypass-tun = 10.0.0.0/8,100.64.0.0/10,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,192.0.0.0/24,192.0.2.0/24,192.88.99.0/24,192.168.0.0/16,198.18.0.0/15,198.51.100.0/24,203.0.113.0/24,`)
 - **WARNING / changed**, line 11: DNS resolver list mapped to QuanX; resolver order/fallback and mixed encrypted/unencrypted DNS semantics may differ (`https://dns.alidns.com/dns-query, https://doh.pub/dns-query`)
-- **WARNING / changed**, line 57714: Copied MITM hostnames; QuanX certificate installation/trust and TLS behavior must be configured separately (`hostname = *.google.cn,*.googlevideo.com`)
+- **WARNING / changed**, line 58090: Copied MITM hostnames; QuanX certificate installation/trust and TLS behavior must be configured separately (`hostname = *.google.cn,*.googlevideo.com`)
 
 ## `sr_proxy_banad.conf`
 
@@ -217,27 +217,27 @@ Status: **passed with documented caveats**
 - **WARNING / changed**, line 9: skip-proxy entries mapped to direct filter rules; bypassing the tunnel and direct routing are not identical (`192.168.0.0/16, 10.0.0.0/8, 172.16.0.0/12, fe80::/10, fc00::/7, localhost, *.local, *.lan, *.internal, e.crashlytics.com, captive.apple.com, sequoia.apple.com, seed-sequoia.siri.ap`)
 - **WARNING / changed**, line 10: bypass-tun mapped to QuanX excluded_routes; validate equivalent tunnel scope (`bypass-tun = 10.0.0.0/8,100.64.0.0/10,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,192.0.0.0/24,192.0.2.0/24,192.88.99.0/24,192.168.0.0/16,198.18.0.0/15,198.51.100.0/24,203.0.113.0/24,`)
 - **WARNING / changed**, line 11: DNS resolver list mapped to QuanX; resolver order/fallback and mixed encrypted/unencrypted DNS semantics may differ (`https://dns.alidns.com/dns-query, https://doh.pub/dns-query`)
-- **WARNING / changed**, line 57722: Copied MITM hostnames; QuanX certificate installation/trust and TLS behavior must be configured separately (`hostname = *.google.cn,*.googlevideo.com`)
+- **WARNING / changed**, line 58098: Copied MITM hostnames; QuanX certificate installation/trust and TLS behavior must be configured separately (`hostname = *.google.cn,*.googlevideo.com`)
 
 ## `sr_top500_banlist.conf`
 
-- **WARNING / changed**, line 30342: Mapped external resource path from Shadowrocket to QuantumultX; verify target list semantics and URL availability (`RULE-SET,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/AppleNews/AppleNews.list,PROXY`)
+- **WARNING / changed**, line 30343: Mapped external resource path from Shadowrocket to QuantumultX; verify target list semantics and URL availability (`RULE-SET,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/AppleNews/AppleNews.list,PROXY`)
 - **WARNING / changed**, line 7: IPv6 disabled using QuanX [dns] no-ipv6; tunnel behavior may differ (`ipv6 = false`)
 - **WARNING / unsupported**, line 8: Shadowrocket setting not represented in QuanX output: bypass-system=true (`bypass-system = true`)
 - **WARNING / changed**, line 9: skip-proxy entries mapped to direct filter rules; bypassing the tunnel and direct routing are not identical (`192.168.0.0/16, 10.0.0.0/8, 172.16.0.0/12, fe80::/10, fc00::/7, localhost, *.local, *.lan, *.internal, e.crashlytics.com, captive.apple.com, sequoia.apple.com, seed-sequoia.siri.ap`)
 - **WARNING / changed**, line 10: bypass-tun mapped to QuanX excluded_routes; validate equivalent tunnel scope (`bypass-tun = 10.0.0.0/8,100.64.0.0/10,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,192.0.0.0/24,192.0.2.0/24,192.88.99.0/24,192.168.0.0/16,198.18.0.0/15,198.51.100.0/24,203.0.113.0/24,`)
 - **WARNING / changed**, line 11: DNS resolver list mapped to QuanX; resolver order/fallback and mixed encrypted/unencrypted DNS semantics may differ (`https://dns.alidns.com/dns-query, https://doh.pub/dns-query`)
-- **WARNING / changed**, line 30351: Copied MITM hostnames; QuanX certificate installation/trust and TLS behavior must be configured separately (`hostname = *.google.cn,*.googlevideo.com`)
+- **WARNING / changed**, line 30352: Copied MITM hostnames; QuanX certificate installation/trust and TLS behavior must be configured separately (`hostname = *.google.cn,*.googlevideo.com`)
 
 ## `sr_top500_banlist_ad.conf`
 
-- **WARNING / changed**, line 88029: Mapped external resource path from Shadowrocket to QuantumultX; verify target list semantics and URL availability (`RULE-SET,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/AppleNews/AppleNews.list,PROXY`)
+- **WARNING / changed**, line 88406: Mapped external resource path from Shadowrocket to QuantumultX; verify target list semantics and URL availability (`RULE-SET,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/AppleNews/AppleNews.list,PROXY`)
 - **WARNING / changed**, line 7: IPv6 disabled using QuanX [dns] no-ipv6; tunnel behavior may differ (`ipv6 = false`)
 - **WARNING / unsupported**, line 8: Shadowrocket setting not represented in QuanX output: bypass-system=true (`bypass-system = true`)
 - **WARNING / changed**, line 9: skip-proxy entries mapped to direct filter rules; bypassing the tunnel and direct routing are not identical (`192.168.0.0/16, 10.0.0.0/8, 172.16.0.0/12, fe80::/10, fc00::/7, localhost, *.local, *.lan, *.internal, e.crashlytics.com, captive.apple.com, sequoia.apple.com, seed-sequoia.siri.ap`)
 - **WARNING / changed**, line 10: bypass-tun mapped to QuanX excluded_routes; validate equivalent tunnel scope (`bypass-tun = 10.0.0.0/8,100.64.0.0/10,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,192.0.0.0/24,192.0.2.0/24,192.88.99.0/24,192.168.0.0/16,198.18.0.0/15,198.51.100.0/24,203.0.113.0/24,`)
 - **WARNING / changed**, line 11: DNS resolver list mapped to QuanX; resolver order/fallback and mixed encrypted/unencrypted DNS semantics may differ (`https://dns.alidns.com/dns-query, https://doh.pub/dns-query`)
-- **WARNING / changed**, line 88038: Copied MITM hostnames; QuanX certificate installation/trust and TLS behavior must be configured separately (`hostname = *.google.cn,*.googlevideo.com`)
+- **WARNING / changed**, line 88415: Copied MITM hostnames; QuanX certificate installation/trust and TLS behavior must be configured separately (`hostname = *.google.cn,*.googlevideo.com`)
 
 ## `sr_top500_whitelist.conf`
 
@@ -251,10 +251,10 @@ Status: **passed with documented caveats**
 
 ## `sr_top500_whitelist_ad.conf`
 
-- **WARNING / changed**, line 58542: Mapped external resource path from Shadowrocket to QuantumultX; verify target list semantics and URL availability (`RULE-SET,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/AppleNews/AppleNews.list,PROXY`)
+- **WARNING / changed**, line 58918: Mapped external resource path from Shadowrocket to QuantumultX; verify target list semantics and URL availability (`RULE-SET,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/AppleNews/AppleNews.list,PROXY`)
 - **WARNING / changed**, line 7: IPv6 disabled using QuanX [dns] no-ipv6; tunnel behavior may differ (`ipv6 = false`)
 - **WARNING / unsupported**, line 8: Shadowrocket setting not represented in QuanX output: bypass-system=true (`bypass-system = true`)
 - **WARNING / changed**, line 9: skip-proxy entries mapped to direct filter rules; bypassing the tunnel and direct routing are not identical (`192.168.0.0/16, 10.0.0.0/8, 172.16.0.0/12, fe80::/10, fc00::/7, localhost, *.local, *.lan, *.internal, e.crashlytics.com, captive.apple.com, sequoia.apple.com, seed-sequoia.siri.ap`)
 - **WARNING / changed**, line 10: bypass-tun mapped to QuanX excluded_routes; validate equivalent tunnel scope (`bypass-tun = 10.0.0.0/8,100.64.0.0/10,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,192.0.0.0/24,192.0.2.0/24,192.88.99.0/24,192.168.0.0/16,198.18.0.0/15,198.51.100.0/24,203.0.113.0/24,`)
 - **WARNING / changed**, line 11: DNS resolver list mapped to QuanX; resolver order/fallback and mixed encrypted/unencrypted DNS semantics may differ (`https://dns.alidns.com/dns-query, https://doh.pub/dns-query`)
-- **WARNING / changed**, line 58551: Copied MITM hostnames; QuanX certificate installation/trust and TLS behavior must be configured separately (`hostname = *.google.cn,*.googlevideo.com`)
+- **WARNING / changed**, line 58927: Copied MITM hostnames; QuanX certificate installation/trust and TLS behavior must be configured separately (`hostname = *.google.cn,*.googlevideo.com`)
